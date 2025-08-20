@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  
+  <title>
+     Minaty-Shop
+
+  </title>
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/stylesheet.css"/>
+</head>
+<body>
+  <!-- Header -->
+ <div class="container">
+  <header>
+    <h1><span><a href=""><i class="fa-solid fa-shop"></i></a></span> Minaty Shop</h1>
+    
+    <button id="cartBtn">Cart <i class="fa-solid fa-cart-shopping"></i>(<span id="cartCount">0</span>)</button>
+  </header>
+
+  <!-- Search + Sort -->
+  <section class="filters">
+    <input type="text" id="searchInput" placeholder="Search products...">
+    <select id="sortSelect">
+      <option value="default">Sort by</option>
+      <option value="low">Price: Low → High</option>
+      <option value="high">Price: High → Low</option>
+    </select>
+  </section>
+
+  <!-- Products Grid -->
+  <main id="productGrid"></main>
+
+  <!-- Cart Drawer -->
+  <aside id="cartDrawer" class="hidden">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="closeCart">✖</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-footer">
+      <p>Total: BDT<span id="cartTotal">0.00</span></p>
+      <button id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+  <div class="footer"><a href="#">CONTAC US</a>
+<a href="#">ABOUT US</a>
+</div>
+</div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
